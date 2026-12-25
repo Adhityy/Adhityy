@@ -18,7 +18,7 @@
 I am an **Informatics Engineering undergraduate (Class of 2024)** at **Budi Luhur University** with a strong interest in software and web development. Through coursework and personal projects, I have been building a foundation in frontend interfaces, backend APIs, and relational databases.
 
 - 🎓 **Education:** Informatics Engineering, Budi Luhur University (2024)
-- 🎯 **Goal:** Seeking an **Internship (Magang)** in Software / Web / Application Development where I can learn from a real engineering team and grow my technical skills
+- 🎯 **Goal:** Seeking an **Internship** in Software / Web / Application Development where I can learn from a real engineering team and grow my technical skills
 - 🌱 **Currently Learning:** Clean code practices, REST API design, and modern web workflows
 - 💼 **LinkedIn:** Aditya Pratama · 📧 **Email:** `Adhity165@gmail.com` · 📸 **Instagram:** `@Adhity.p`
 
