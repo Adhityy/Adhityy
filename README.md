@@ -1,11 +1,13 @@
 <div align="center">
 
-# Hi, I'm Adityaa 👋
-### Fullstack Developer
+![Aditya Pratama Banner](./banner.png)
 
-Building end-to-end web applications — from responsive interfaces to secure, database-driven APIs.
+# Hi, I'm Aditya Pratama 👋
+### Informatics Engineering Student · Open to Software & Web Development Internships
 
 [![GitHub](https://img.shields.io/badge/GitHub-Adhityy-181717?style=for-the-badge&logo=github)](https://github.com/Adhityy)
+[![Email](https://img.shields.io/badge/Email-Adhity165%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Adhity165@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-Adhity.p-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/Adhity.p)
 
 </div>
 
@@ -13,47 +15,51 @@ Building end-to-end web applications — from responsive interfaces to secure, d
 
 ## About Me
 
-I am a **Fullstack Developer** experienced in designing and building modern web applications across both frontend and backend stacks. I enjoy turning real-world workflows into clean, reliable software — from authentication, payment integration, and REST APIs to interactive dashboards.
+I am an **Informatics Engineering undergraduate (Class of 2024)** at **Budi Luhur University** with a strong interest in software and web development. Through coursework and personal projects, I have been building a foundation in frontend interfaces, backend APIs, and relational databases.
 
-- 🌱 **Currently focusing on:** Fullstack Web Development (`Next.js`, `TypeScript`, `Spring Boot`, `Laravel`, `Vue.js`)
-- 💡 **Interests:** Clean Architecture, RESTful APIs, Database Design, and Automated Notifications
-- 📫 **Open to:** Fullstack / Backend / Frontend Developer opportunities
+- 🎓 **Education:** Informatics Engineering, Budi Luhur University (2024)
+- 🎯 **Goal:** Seeking an **Internship (Magang)** in Software / Web / Application Development where I can learn from a real engineering team and grow my technical skills
+- 🌱 **Currently Learning:** Clean code practices, REST API design, and modern web workflows
+- 💼 **LinkedIn:** Aditya Pratama · 📧 **Email:** `Adhity165@gmail.com` · 📸 **Instagram:** `@Adhity.p`
 
 ---
 
-## Tech Stack
+## Technologies I've Worked With
 
-**Frontend**  
+> Tools and technologies I have explored and practiced through university coursework and personal projects:
+
+**Languages**  
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-**Backend & Databases**  
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+**Frameworks & Libraries**  
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+
+**Databases & Tools**  
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-
-**Tools & Infrastructure**  
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
 ---
 
-## Featured Projects
+## Coursework & Personal Projects
 
-| Project | Stack | Highlights |
+| Project | Stack | What I Built / Learned |
 | :--- | :--- | :--- |
-| [**Rossy Laundry**](https://github.com/Adhityy/rossy-laundry) | `Next.js` `TypeScript` `Prisma` `PostgreSQL` `NextAuth` | Fullstack laundry management system with customer order tracking, **Midtrans** payment gateway, **WhatsApp** notifications, and admin financial reports (Excel export). |
-| [**ProjectFlow**](https://github.com/Adhityy/ProjectFlow) | `Vue 3` `Vite` `PHP (OOP)` | Task & project management SPA featuring reactive KPI dashboards, team workload utilization tracking, multi-criteria filtering, and **DFS circular-dependency detection**. |
-| [**KampusKu - CampusHub**](https://github.com/Adhityy/KampusKu-CampusHub) | `Laravel` `PHP` `Vite` | Campus hub web application structured with MVC architecture, database migrations, and Postman-tested API endpoints. |
-| [**Spring Catalog API**](https://github.com/Adhityy/spring-catalog-api) | `Java` `Spring Boot` `Spring Security` `MySQL` `Docker` | RESTful product catalog backend with **JWT stateless authentication**, Jakarta Bean Validation, centralized `@RestControllerAdvice` error handling, and Docker setup. |
+| [**Rossy Laundry**](https://github.com/Adhityy/rossy-laundry) | `Next.js` `TypeScript` `Prisma` `PostgreSQL` | Web app for laundry order management, customer order tracking, **Midtrans** payment integration, and WhatsApp notifications. |
+| [**ProjectFlow**](https://github.com/Adhityy/ProjectFlow) | `Vue 3` `Vite` `PHP` | Task management web app with KPI summary cards, team workload tracking, task filtering, and dependency validation. |
+| [**KampusKu - CampusHub**](https://github.com/Adhityy/KampusKu-CampusHub) | `Laravel` `PHP` `Vite` | Campus web application built to practice MVC architecture, database migrations, and API testing with Postman. |
+| [**Spring Catalog API**](https://github.com/Adhityy/spring-catalog-api) | `Java` `Spring Boot` `MySQL` `Docker` | University coursework project implementing REST endpoints, input validation, JWT authentication, and Docker setup. |
 
 ---
 
