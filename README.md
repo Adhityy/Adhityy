@@ -54,6 +54,7 @@ I am an **Informatics Engineering undergraduate (Class of 2024)** at **Budi Luhu
 
 | Project | Stack | What I Built / Learned |
 | :--- | :--- | :--- |
+| [**AksiKita**](https://github.com/Adhityy/AksiKita) | `Vue 3` `PHP 8.2` `MySQL` `Leaflet` | Multi-role volunteer platform with concurrency-safe shift booking (`SELECT FOR UPDATE`), Smart Matching, QR session check-in, and SHA-256 E-Certificates. |
 | [**Rossy Laundry**](https://github.com/Adhityy/Rossy-Laundry) ([Live Demo](https://rossy-laundry-ten.vercel.app)) | `Next.js` `TypeScript` `Prisma` `PostgreSQL` | Web app for laundry order management, customer order tracking, **Midtrans** payment integration, and WhatsApp notifications. |
 | [**ProjectFlow**](https://github.com/Adhityy/ProjectFlow) | `Vue 3` `Vite` `PHP` | Task management web app with KPI summary cards, team workload tracking, task filtering, and dependency validation. |
 | [**KampusKu (CampusHub)**](https://github.com/Adhityy/KampusKu) | `Laravel 12` `Sanctum` `Vue 3` | Campus event & registration portal + REST API with token auth, duplicate-registration guard, rating comments, and Postman/PHPUnit tests. |
